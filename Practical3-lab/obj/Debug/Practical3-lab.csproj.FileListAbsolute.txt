@@ -1,0 +1,7 @@
+C:\Users\DELL\source\repos\Practical3-lab\bin\Debug\Practical3-lab.exe.config
+C:\Users\DELL\source\repos\Practical3-lab\bin\Debug\Practical3-lab.exe
+C:\Users\DELL\source\repos\Practical3-lab\bin\Debug\Practical3-lab.pdb
+C:\Users\DELL\source\repos\Practical3-lab\obj\Debug\Practical3-lab.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\Practical3-lab\obj\Debug\Practical3-lab.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Practical3-lab\obj\Debug\Practical3-lab.exe
+C:\Users\DELL\source\repos\Practical3-lab\obj\Debug\Practical3-lab.pdb
