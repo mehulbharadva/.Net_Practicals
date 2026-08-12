@@ -1,0 +1,7 @@
+C:\Users\DELL\source\repos\Practical1\obj\Debug\Practical1.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\Practical1\obj\Debug\Practical1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Practical1\bin\Debug\Practical1.exe.config
+C:\Users\DELL\source\repos\Practical1\bin\Debug\Practical1.exe
+C:\Users\DELL\source\repos\Practical1\bin\Debug\Practical1.pdb
+C:\Users\DELL\source\repos\Practical1\obj\Debug\Practical1.exe
+C:\Users\DELL\source\repos\Practical1\obj\Debug\Practical1.pdb
