@@ -1,59 +1,86 @@
-﻿using System;
+﻿//using System;
+//using System.Collections.Generic;
+//using System.Linq;
+//using System.Text;
+//using System.Threading.Tasks;
+
+//namespace Practical2
+//{
+//    internal class Program
+//    {
+//        static void Main(string[] args)
+//        {
+//        }
+//    }
+//}
+
+using System;
 using System.Collections.Generic;
 
-namespace Practical4_lab
+namespace Practical5_lab
 {
-    class student
+    interface IPayable
     {
-        private int Rollno;
+        double CalculateSalary();
+    }
+
+    class Employee : IPayable
+    {
         public string Name;
 
-        public student(int Rollno, string Name)
+        public Employee(string name)
         {
-            this.Rollno = Rollno;
-            this.Name = Name;
+            Name = name;
         }
-        public void display()
+
+        public virtual double CalculateSalary()
         {
-            Console.WriteLine($"Rollno: { Rollno}, Name: { Name}");
+            return 0;
         }
     }
+
+    class FullTimeEmployee : Employee
+    {
+        public double MonthlySalary;
+
+        public FullTimeEmployee(string name, double monthlySalary) : base(name)
+        {
+            MonthlySalary = monthlySalary;
+        }
+        public override double CalculateSalary()
+        {
+            return MonthlySalary;
+        }
+    }
+    class PartTimeEmployee : Employee
+    {
+        public double HourlyRate;
+        public int HoursWorked;
+
+        public PartTimeEmployee(string name, double hourlyRate, int hoursWorked) : base(name)
+        {
+            HourlyRate = hourlyRate;
+            HoursWorked = hoursWorked;
+        }
+
+        public override double CalculateSalary()
+        {
+            return HourlyRate * HoursWorked;
+        }
+    }
+
     internal class Program
     {
         static void Main(string[] args)
         {
-            List<student> students = new List<student>();
-            int Roll_no = 1;
-            bool running = true;
+            List<Employee> employees = new List<Employee>();
 
-            while (running) {
-                Console.WriteLine("1. Admit Student 2. view 3. Exit");
-                Console.WriteLine("Enter Choice : ");
-                string choice = (Console.ReadLine());
-                if (choice == "1")
-                {
-                    Console.Write("Enter Name : ");
-                    string name = Console.ReadLine();
-                    student s = new student(Roll_no, name);
-                    students.Add(s);
-                    Roll_no = Roll_no + 1;
-                }
-                else if (choice == "2")
-                {
-                    foreach(student s in students)
-                    {
-                        s.display();
-                    }
-                }
-                else if(choice == "3")
-                {
-                    running = false;
-                }
-                else { 
-                    Console.WriteLine("Invalid Choice"); 
-                }
+            employees.Add(new FullTimeEmployee("Mehul", 50000));
+            employees.Add(new PartTimeEmployee("Amit", 500, 80));
+            foreach (Employee e in employees)
+            {
+                Console.WriteLine(e.Name + " - Salary: " + e.CalculateSalary());
             }
-            
         }
     }
 }
